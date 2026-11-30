@@ -59,22 +59,21 @@
     <script>
         import { animate, cubicBezier, createTimeline } from 'animejs';
         const timeline = createTimeline(parameters);
-        .label('start', 0)
+        chiori.label('start', 0)
         .add('.chiori', {
         x: '15',
         duration: 1,
         }, 500)
         animate('.chiori', {
-        x: 100,
-        y: 100,
-        duration: 100,
+         x: 100,
+         y: 100,
+        duration: 10,
         ease: cubicBezier(0.845,0.205,0.246,0.78)
         
         });
         // import { animate, utils, stagger } from 'animejs';
 
         // const [ $playButton ] = utils.$('.play');
-
         // const animation = animate('.square', {
         // x: '17rem',
         // ease: 'inOutSine',

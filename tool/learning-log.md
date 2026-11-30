@@ -41,6 +41,18 @@
     * im trying this by using [timelines](https://animejs.com/documentation/timeline)
     * this also helps me see how to combine things
     
+### 11/29/2026:
+* i really dont get why i can't make the img stop. ive tried changing almost everything. i even learned that changong the durration changed the speed
+
+* i tried something different today.
+* i used a different file seperate from the one i was working on to better see what i was doing
+* i tried to use a play button but it still wont work
+    * i looked it up "why is my animejs code not working' and it suggested that i look in my console
+        * i didnt understand my console so i showed the icture of what my console looked like
+        * it said to make sure i sure have `<script type="moledule">` to connect the animejs
+        * NOW IT WORKS
+
+
 <!-- 
 ### 11/03/2026:
 * Text
