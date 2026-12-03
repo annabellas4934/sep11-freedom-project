@@ -2,11 +2,11 @@
 ##### 11/09/26
 
 ## Context: 
-I was inspired by a deck of cards on the desk. In class me and Franco would spread the cards and pick a card out and look at it, hoping we would get a high value card. This inspired me to make a wishing simulator game based off of cards. This [Honkai Star rail wishing simulator](https://hsr.wishsimulator.app/) is what I'm trying to do on a lower scale. You could pull as much as you like and you can check your inventory. I wanted a smooth pulling animation and stumbled upon [Animejs](https://animejs.com) which has super smooth animations, especially with easing and other movements for an element. The HSR wishing sim has the feature to check what you already claimed, and to do this you need a database. My partner Evangelina Ermakova is working on [Firebase](https://firebase.google.com/), a tool for storing data. 
+I was inspired by a deck of cards on the desk. In class me and Franco would spread the cards and pick a card out and look at it, hoping we would get a high value card. This inspired me to make a wishing simulator game based off of cards. This [Honkai Star rail wishing simulator](https://hsr.wishsimulator.app/) is what I'm trying to do on a lower scale. You could pull as much as you like and you can check your inventory. I wanted a smooth pulling animation and stumbled upon [Animejs](https://animejs.com) which let's me make super smooth animations, especially with easing and other movements for an element. The HSR wishing sim has the feature to check what you already claimed, and to do this you need a database. My partner Evangelina Ermakova is working on [Firebase](https://firebase.google.com/), a tool for storing data. 
 
 Anime js uses javascript over using css for animations. 
 while tinkering my css file had:
-```
+``` css
 .square {
             width: 100px;
             height: 100px;
@@ -23,7 +23,7 @@ while tinkering my css file had:
 ```
 This has a more minimized css that would usually be used for animation.
 then the javascipt would have:
-```
+``` js
         animate('.square', {
          x: 100,
          y: 100,
