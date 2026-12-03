@@ -13,8 +13,15 @@ while tinkering my css file had:
             background-color: #3498db;
             margin: 50px;
             border-radius: 8px;
+        @keyframes x-animation {
+        to { transform: translateX(100cqw); }
+        }
+
+        .chiori {
+        animation: x-animation 1s cubic-bezier(0.845,0.205,0.246,0.78) forwards;
+        }
 ```
-nothing specific for animating such as keyframes.
+This has a more minimized css that would usually be used for animation.
 then the javascipt would have:
 ```
         animate('.square', {
@@ -25,6 +32,9 @@ then the javascipt would have:
         
         });
 ```
+
+Usually css animation would use up many lines of code which could get difficult to navigate. Animejs makes it compact and in javascript, reducing the need for css.
+
 
 ## Skills:
 * **Collaboration**: When I found out that in order to store data I needed to use something like firebase, something difficult to learn and blocked from the school, I was thinking about not doing Firebase at all and just using Animejs and trying out Firebase later if I had time, but then Evangelina came to me asking to work on the project with me since she was interested in my project idea. I told her how I wanted to store data with Firebase, and she took up the job. Having her work on Firebase will definitely help make the game much more fun and it would be great to also have her work on the creative side of the project as well. Rather than drawing everything myself, she offered to help me with the art too. This help took much of the work off my hands.
