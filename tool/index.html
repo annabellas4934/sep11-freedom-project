@@ -9,25 +9,26 @@
         <!-- <link href="style.css" rel="stylesheet" type="text/css" /> -->
         <style>
             /* CSS */
-            .square {
+            /* .square {
             width: 100px;
             height: 100px;
             background-color: #3498db;
             margin: 50px;
             border-radius: 8px;
-             }
+             } */
         </style>
         
         <title>Title</title>
     </head>
     <body>
         <!-- HTML -->
-        <div class="medium row">
+        <!-- <div class="medium row">
         <div class="square"></div>
-        </div>
-        <div class="medium row">
-        <div class="square"></div>
-        </div>
+        </div> -->
+        <img src="chiori.jpeg" class = "chiori" >
+            <div class="medium row">
+                <div class="chiori"></div>
+            </div>
         <div class="medium row">
         <fieldset class="controls">
             <button class="button play">Play</button>
@@ -46,7 +47,7 @@
 
             const [$playButton] = utils.$(".play");
 
-            const animation = animate(".square", {
+            const animation = animate(".chiori", {
             x: "17rem",
             ease: "inOutSine",
             delay: stagger(100),

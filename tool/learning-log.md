@@ -58,6 +58,7 @@
 * [this stuff kinda cool maybe i want it](https://animejs.com/documentation/layout/usage/dom-order-change-animation)
 * [i dont wanna loose the buton animation thing](https://animejs.com/documentation/animation/animation-methods/play)
 * i couldn't figure out the problem but since the index.html is working imm just tinker on that till it breaks
+* yep it works fine on the other file!
 <!-- 
 ### 11/03/2026:
 * Text
