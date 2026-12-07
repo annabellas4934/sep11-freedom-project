@@ -53,7 +53,11 @@
         * NOW IT WORKS
 
 ### 12/06/2026:
-* 
+* im trying to solve the problem in the chiori file the same way i tinkered last time but something isnt working
+* i think the anime.js website updated so now im kinda lost literally im lost on the website
+* [this stuff kinda cool maybe i want it](https://animejs.com/documentation/layout/usage/dom-order-change-animation)
+* [i dont wanna loose the buton animation thing](https://animejs.com/documentation/animation/animation-methods/play)
+* i couldn't figure out the problem but since the index.html is working imm just tinker on that till it breaks
 <!-- 
 ### 11/03/2026:
 * Text
