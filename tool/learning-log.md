@@ -52,7 +52,8 @@
         * it said to make sure i sure have `<script type="moledule">` to connect the animejs
         * NOW IT WORKS
 
-
+### 12/06/2026:
+* 
 <!-- 
 ### 11/03/2026:
 * Text
