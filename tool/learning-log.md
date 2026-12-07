@@ -59,6 +59,12 @@
 * [i dont wanna loose the buton animation thing](https://animejs.com/documentation/animation/animation-methods/play)
 * i couldn't figure out the problem but since the index.html is working imm just tinker on that till it breaks
 * yep it works fine on the other file!
+
+### 12/07/2026:
+* Okay today i added a new character and she was put in there with little to no problems. now that i have multiple charactres i needed to change the class to make things more reasonable and that caused some issues since i needed to make sure everything was adjusted.
+    * they were stagered originally and i didnt want that so i founf the code and deleted it.
+* changing the x in the script will change how far they go, i changed the number from 17 to 50 so they went farther
+
 <!-- 
 ### 11/03/2026:
 * Text
